@@ -1,0 +1,187 @@
+/* ===================================
+   Cosméticos - Estilos Globales
+   =================================== */
+
+:root {
+    --color-primario: #e91e63;
+    --color-primario-oscuro: #c2185b;
+    --color-primario-claro: #fce4ec;
+    --color-secundario: #f8bbd0;
+    --color-texto: #333333;
+    --color-fondo: #ffffff;
+    --sombra-suave: 0 2px 8px rgba(0,0,0,0.1);
+    --sombra-fuerte: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* Footer siempre al final */
+main {
+    flex: 1;
+}
+
+/* Navbar custom */
+.navbar {
+    background-color: var(--color-fondo) !important;
+    box-shadow: var(--sombra-suave);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--color-primario) !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--color-primario) !important;
+}
+
+.nav-link.active {
+    color: var(--color-primario) !important;
+}
+
+/* Footer */
+footer {
+    background-color: var(--color-primario-claro) !important;
+    color: var(--color-texto);
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: var(--color-primario);
+    border-color: var(--color-primario);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--color-primario-oscuro);
+    border-color: var(--color-primario-oscuro);
+}
+
+.btn-outline-primary {
+    color: var(--color-primario);
+    border-color: var(--color-primario);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary.active {
+    background-color: var(--color-primario);
+    border-color: var(--color-primario);
+    color: white;
+}
+
+.btn-outline-secondary {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--color-primario-claro);
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--color-primario-claro) 0%, var(--color-secundario) 100%);
+    border-radius: 0 0 2rem 2rem;
+    padding: 3rem 0;
+}
+
+.hero-section h1 {
+    color: var(--color-primario);
+}
+
+/* Productos Destacados */
+.productos-destacados .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: var(--sombra-suave);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.productos-destacados .card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.productos-destacados .card-img-top {
+    object-fit: cover;
+    height: 200px;
+}
+
+.productos-destacados .card-title {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-texto);
+}
+
+/* Cómo Funciona */
+.como-funciona {
+    background-color: #f8f9fa;
+}
+
+.step-card {
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Catálogo */
+.categorias .btn {
+    border-radius: 2rem;
+    padding: 0.5rem 1.25rem;
+}
+
+.categorias .btn.active {
+    background-color: #e91e63;
+    border-color: #e91e63;
+    color: white;
+}
+
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card .card-img-top {
+    object-fit: cover;
+    height: 200px;
+}
+
+.product-card .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+}
